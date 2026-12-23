@@ -167,7 +167,7 @@
     "excerpt": "Plan, word and pilot semi-structured interview questions that answer your research questions.",
     "tag": "Research methods",
     "date": "2026-12-07",
-    "readTime": 8
+    "readTime": 7
   },
   {
     "slug": "how-to-paraphrase-and-avoid-plagiarism",
@@ -207,6 +207,16 @@
     "excerpt": "Sort comments, build an action plan and turn supervisor feedback into a stronger dissertation.",
     "tag": "Writing",
     "date": "2026-12-21",
+    "readTime": 7
+  },
+  {
+    "slug": "dissertation-timeline-12-week-plan",
+    "title": "Dissertation Timeline: Planning a 12-Week Schedule",
+    "seoTitle": "Dissertation Timeline: A 12-Week Schedule | Thesis Craft Mentors",
+    "description": "Plan your dissertation in 12 weeks: work backwards from the deadline, follow a phase-by-phase schedule, set weekly tasks and learn how to recover if you fall behind.",
+    "excerpt": "Break your dissertation into a realistic 12-week plan with weekly tasks and built-in buffers.",
+    "tag": "Planning",
+    "date": "2026-12-24",
     "readTime": 7
   }
 ]
